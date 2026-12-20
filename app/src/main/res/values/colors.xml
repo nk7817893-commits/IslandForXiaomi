@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Realme UI 7.0 Pure AMOLED Palette -->
+    <color name="capsule_bg">#000000</color>
+    <color name="capsule_border">#222222</color>
+    <color name="capsule_surface_elevated">#121215</color>
+    <color name="capsule_text_primary">#FFFFFF</color>
+    <color name="capsule_text_secondary">#A1A1AA</color>
+
+    <!-- Main Setup App Palette -->
+    <color name="app_bg">#07070A</color>
+    <color name="card_bg">#121217</color>
+    <color name="card_border">#22222A</color>
+    <color name="text_primary">#F4F4F5</color>
+    <color name="text_secondary">#9CA3AF</color>
+
+    <!-- Semantic Accents -->
+    <color name="accent_green">#10B981</color>
+    <color name="accent_red">#EF4444</color>
+    <color name="accent_amber">#F59E0B</color>
+    <color name="accent_cyan">#06B6D4</color>
+    <color name="accent_blue">#38BDF8</color>
+    <color name="status_dot_bg">#1E1E26</color>
+</resources>

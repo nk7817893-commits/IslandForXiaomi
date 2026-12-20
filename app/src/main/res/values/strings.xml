@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Air Capsule</string>
+    <string name="app_subtitle">Realme UI 7.0 Dynamic Pill • HyperOS 1 Ready</string>
+
+    <!-- Services -->
+    <string name="accessibility_service_label">Air Capsule Overlay</string>
+    <string name="accessibility_service_description">Renders the live AMOLED Air Capsule around the punch-hole camera for active calls, media, torch, and hotspot using TYPE_ACCESSIBILITY_OVERLAY so it stays alive after clearing recents or locking the screen.</string>
+    <string name="notification_listener_label">Air Capsule Media Listener</string>
+
+    <!-- Keep-Alive Notification -->
+    <string name="notification_channel_name">Air Capsule Background Service</string>
+    <string name="notification_channel_desc">Minimal silent notification keeping Air Capsule active on Xiaomi HyperOS 1.</string>
+    <string name="notification_keep_alive_text">Active and monitoring calls, media, torch, and hotspot</string>
+
+    <!-- Global Status -->
+    <string name="status_active_protected">Active • HyperOS Guard Running</string>
+    <string name="status_setup_incomplete">Setup Needed • Complete Permissions</string>
+    <string name="status_paused">Paused</string>
+    <string name="status_granted">Granted</string>
+    <string name="status_required">Required</string>
+    <string name="action_grant">Grant</string>
+    <string name="action_manage">Manage</string>
+    <string name="msg_enable_accessibility_first">Enable the Air Capsule Accessibility Service first.</string>
+    <string name="msg_cannot_open_settings">Unable to open system settings on this device.</string>
+
+    <!-- Setup Checklist -->
+    <string name="section_permissions">Required Permissions</string>
+    <string name="perm_accessibility_title">Accessibility Service</string>
+    <string name="perm_accessibility_desc">Hosts the decoupled capsule overlay that survives swipe-away and lock screen.</string>
+    <string name="perm_notification_listener_title">Notification Listener</string>
+    <string name="perm_notification_listener_desc">Detects actively playing media sessions with album art and live timing.</string>
+    <string name="perm_overlay_title">Draw Over Other Apps</string>
+    <string name="perm_overlay_desc">Backup overlay permission required by Xiaomi HyperOS security checks.</string>
+    <string name="perm_phone_title">Phone State &amp; Call Control</string>
+    <string name="perm_phone_desc">Grants READ_PHONE_STATE &amp; ANSWER_PHONE_CALLS for call capsule and End Call button.</string>
+    <string name="perm_battery_title">Battery Optimization Exemption</string>
+    <string name="perm_battery_desc">Prevents Deep Doze from killing the service or delaying call/media capsules.</string>
+    <string name="perm_notifications_title">Post Notifications (Android 13+)</string>
+    <string name="perm_notifications_desc">Allows the silent foreground keep-alive notification on HyperOS 1.</string>
+
+    <!-- Calibration -->
+    <string name="section_calibration">Punch-Hole Alignment &amp; Size</string>
+    <string name="label_offset_x">Horizontal Offset (X)</string>
+    <string name="label_offset_y">Vertical Offset (Y)</string>
+    <string name="label_scale">Capsule Size</string>
+    <string name="action_preview">Show Preview</string>
+    <string name="action_reset">Reset</string>
+
+    <!-- HyperOS 1 Anti-Kill Tips -->
+    <string name="section_hyperos">HyperOS 1 Anti-Kill Guard</string>
+    <string name="hyperos_tips_body">1. Enable Autostart for Air Capsule.\n2. Set Battery Saver to \"No restrictions\".\n3. Lock the app once in Recent Apps (optional; Accessibility overlay persists even if swiped away).</string>
+    <string name="action_open_autostart">Open Autostart</string>
+    <string name="action_open_app_info">App Info</string>
+
+    <!-- Call Capsule -->
+    <string name="call_incoming">Incoming Call</string>
+    <string name="call_outgoing">Outgoing Call</string>
+    <string name="call_active">Ongoing Call</string>
+    <string name="call_ringing_short">Ringing</string>
+    <string name="call_end">End</string>
+    <string name="call_speaker_on">Speaker On</string>
+    <string name="call_speaker_off">Speaker Off</string>
+    <string name="timer_zero">00:00</string>
+
+    <!-- Media Capsule -->
+    <string name="media_unknown_artist">Now Playing</string>
+    <string name="media_prev">Previous</string>
+    <string name="media_play_pause">Play or Pause</string>
+    <string name="media_next">Next</string>
+
+    <!-- Torch Capsule -->
+    <string name="torch_on_title">Torch is On</string>
+    <string name="torch_on_short">On</string>
+    <string name="torch_subtitle">Flashlight active</string>
+    <string name="torch_turn_off">Turn Off Torch</string>
+
+    <!-- Hotspot Capsule -->
+    <string name="hotspot_on_title">Hotspot is On</string>
+    <string name="hotspot_on_short">Live</string>
+    <string name="hotspot_subtitle">Portable hotspot sharing active</string>
+    <string name="hotspot_turn_off">Hotspot Settings</string>
+
+    <!-- Alignment Preview -->
+    <string name="preview_title">Air Capsule</string>
+    <string name="preview_subtitle">Drag sliders to align with your punch-hole camera</string>
+    <string name="preview_short">Aligned</string>
+</resources>

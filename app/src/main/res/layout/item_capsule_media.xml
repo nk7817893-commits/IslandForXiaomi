@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Collapsed Punch-Hole Pill -->
+    <LinearLayout
+        android:id="@+id/collapsedContainer"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clickable="true"
+        android:focusable="false"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="9dp"
+        android:paddingEnd="12dp">
+
+        <ImageView
+            android:id="@+id/ivMediaArtCollapsed"
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:background="@drawable/bg_album_art"
+            android:contentDescription="@string/media_unknown_artist"
+            android:scaleType="centerCrop"
+            android:src="@drawable/ic_music_note" />
+
+        <!-- Center Punch-Hole Camera Spacer -->
+        <Space
+            android:layout_width="0dp"
+            android:layout_height="1dp"
+            android:layout_weight="1" />
+
+        <com.aircapsule.hyperos.overlay.WaveformView
+            android:id="@+id/mediaWaveform"
+            android:layout_width="18dp"
+            android:layout_height="14dp" />
+
+    </LinearLayout>
+
+    <!-- Expanded Rectangular Media Card -->
+    <LinearLayout
+        android:id="@+id/expandedContainer"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:paddingStart="16dp"
+        android:paddingTop="12dp"
+        android:paddingEnd="16dp"
+        android:paddingBottom="10dp"
+        android:visibility="invisible">
+
+        <!-- Header: Art + Title/Artist + Collapse -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:id="@+id/ivMediaArtExpanded"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:background="@drawable/bg_album_art"
+                android:contentDescription="@string/media_unknown_artist"
+                android:scaleType="centerCrop"
+                android:src="@drawable/ic_music_note" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/tvMediaTitle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:ellipsize="end"
+                    android:fontFamily="sans-serif-medium"
+                    android:maxLines="1"
+                    android:text="@string/media_unknown_artist"
+                    android:textColor="@color/capsule_text_primary"
+                    android:textSize="14sp" />
+
+                <TextView
+                    android:id="@+id/tvMediaArtist"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:ellipsize="end"
+                    android:maxLines="1"
+                    android:text="@string/media_unknown_artist"
+                    android:textColor="@color/capsule_text_secondary"
+                    android:textSize="12sp" />
+
+            </LinearLayout>
+
+            <ImageButton
+                android:id="@+id/btnCollapseMedia"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:background="@android:color/transparent"
+                android:contentDescription="@string/app_name"
+                android:padding="4dp"
+                android:src="@drawable/ic_collapse" />
+
+        </LinearLayout>
+
+        <!-- Live Progress Timing + Bar -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/tvMediaCurrentTime"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="sans-serif-medium"
+                android:text="@string/timer_zero"
+                android:textColor="@color/capsule_text_secondary"
+                android:textSize="11sp" />
+
+            <ProgressBar
+                android:id="@+id/progressMedia"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="0dp"
+                android:layout_height="4dp"
+                android:layout_marginStart="8dp"
+                android:layout_marginEnd="8dp"
+                android:layout_weight="1"
+                android:max="1000"
+                android:progress="0"
+                android:progressDrawable="@drawable/progress_media_bar" />
+
+            <TextView
+                android:id="@+id/tvMediaTotalTime"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="sans-serif-medium"
+                android:text="@string/timer_zero"
+                android:textColor="@color/capsule_text_secondary"
+                android:textSize="11sp" />
+
+        </LinearLayout>
+
+        <!-- Transport Controls: Prev / Play-Pause / Next -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <ImageButton
+                android:id="@+id/btnMediaPrev"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:background="@drawable/bg_btn_circle_dark"
+                android:contentDescription="@string/media_prev"
+                android:padding="10dp"
+                android:scaleType="centerInside"
+                android:src="@drawable/ic_prev" />
+
+            <ImageButton
+                android:id="@+id/btnMediaPlayPause"
+                android:layout_width="44dp"
+                android:layout_height="44dp"
+                android:layout_marginStart="24dp"
+                android:layout_marginEnd="24dp"
+                android:background="@drawable/bg_btn_speaker_active"
+                android:contentDescription="@string/media_play_pause"
+                android:padding="11dp"
+                android:scaleType="centerInside"
+                android:src="@drawable/ic_pause"
+                android:tint="@color/capsule_bg" />
+
+            <ImageButton
+                android:id="@+id/btnMediaNext"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:background="@drawable/bg_btn_circle_dark"
+                android:contentDescription="@string/media_next"
+                android:padding="10dp"
+                android:scaleType="centerInside"
+                android:src="@drawable/ic_next" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</FrameLayout>
